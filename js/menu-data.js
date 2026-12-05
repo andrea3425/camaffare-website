@@ -33,7 +33,7 @@
    ============================================================ */
 
 /* ------------------------------------------------------------
-   Menu reale del negozio: 179 voci in 22 categorie.
+   Menu reale del negozio: 178 voci in 21 categorie.
    Due note su come sono stati riportati i dati:
    - "Milingiana friuta" e "I patat" nel menu non hanno un nome di prodotto,
      solo l'elenco degli ingredienti: li ho numerati (Milingiana 1, I patat 1...)
@@ -51,8 +51,8 @@ const CATEGORIE = [
   { id: "pizze-venete",      nome: "Pizze le venete",      icona: "🦁", colore: "#e7edf9" },
   { id: "pizze-vegane",      nome: "Pizze le vegane",      icona: "🌱", colore: "#e2f3ea" },
   { id: "pizze-novita",      nome: "Pizze le novità",      icona: "✨", colore: "#fdeacd" },
-  { id: "milingiana-friuta", nome: "Milingiana friuta",    icona: "🍆", colore: "#ece4f5" },
-  { id: "i-patat",           nome: "I patat",              icona: "🥔", colore: "#fdf0d4" },
+  { id: "milingiana-friuta", nome: "Pizze Milingiana Friuta", icona: "🍆", colore: "#ece4f5" },
+  { id: "i-patat",           nome: "Pizze i patat",        icona: "🥔", colore: "#fdf0d4" },
   { id: "calzone",           nome: "Calzone",              icona: "🌙", colore: "#fde8d8" },
   { id: "calzoncini",        nome: "Calzoncini",           icona: "🥟", colore: "#fdeacd" },
   { id: "calzoni-fritti",    nome: "Calzoni fritti",       icona: "🍳", colore: "#fbe3c8" },
@@ -65,7 +65,6 @@ const CATEGORIE = [
   { id: "pizze-dolci",       nome: "Pizze dolci",          icona: "🍫", colore: "#efe2dc" },
   { id: "bevande",           nome: "Bevande",              icona: "🥤", colore: "#e4eefb" },
   { id: "birre",             nome: "Birre",                icona: "🍺", colore: "#f6e9cf" },
-  { id: "meal-deals",        nome: "Meal deals",           icona: "🎁", colore: "#e9e9ee" },
   { id: "t-shirt",           nome: "T-shirt",              icona: "👕", colore: "#e9e9ee" },
 ];
 
@@ -340,33 +339,33 @@ const PRODOTTI = [
     prezzo: 9.50, foto: "menu/milingiana-8.jpg" },
 
   /* ---------------- I PATAT ---------------- */
-  { id: "i-patat-1", categoria: "i-patat", nome: "I patat 1",
+  { id: "patat-friut-1", categoria: "i-patat", nome: "Patat Friut 1",
     descrizione: "Pomodoro, mozzarella e patate fritte",
-    prezzo: 8.00, foto: "menu/i-patat-1.jpg" },
-  { id: "i-patat-2", categoria: "i-patat", nome: "I patat 2",
+    prezzo: 8.00, foto: "menu/patat-friut-1.jpg" },
+  { id: "patat-friut-2", categoria: "i-patat", nome: "Patat Friut 2",
     descrizione: "Pomodoro, mozzarella, patate fritte e prosciutto cotto",
-    prezzo: 8.50, foto: "menu/i-patat-2.jpg" },
-  { id: "i-patat-3", categoria: "i-patat", nome: "I patat 3",
+    prezzo: 8.50, foto: "menu/patat-friut-2.jpg" },
+  { id: "patat-friut-3", categoria: "i-patat", nome: "Patat Friut 3",
     descrizione: "Pomodoro, mozzarella, patate fritte e wurstel",
-    prezzo: 8.50, foto: "menu/i-patat-3.jpg" },
-  { id: "i-patat-4", categoria: "i-patat", nome: "I patat 4",
+    prezzo: 8.50, foto: "menu/patat-friut-3.jpg" },
+  { id: "patat-o-forn-1", categoria: "i-patat", nome: "Patat o' forn 1",
     descrizione: "Pomodoro, mozzarella, patate al forno, gorgonzola e funghi porcini",
-    prezzo: 9.00, foto: "menu/i-patat-4.jpg" },
-  { id: "i-patat-5", categoria: "i-patat", nome: "I patat 5",
+    prezzo: 9.00, foto: "menu/patat-o-forn-1.jpg" },
+  { id: "patat-o-forn-2", categoria: "i-patat", nome: "Patat o' forn 2",
     descrizione: "Pomodoro, mozzarella, patate al forno, scamorza e pancetta",
-    prezzo: 9.00, foto: "menu/i-patat-5.jpg" },
-  { id: "i-patat-6", categoria: "i-patat", nome: "I patat 6",
+    prezzo: 9.00, foto: "menu/patat-o-forn-2.jpg" },
+  { id: "patat-o-forn-3", categoria: "i-patat", nome: "Patat o' forn 3",
     descrizione: "Pomodoro, mozzarella, patate al forno, grana, salsiccia e funghi crudi",
-    prezzo: 9.50, foto: "menu/i-patat-6.jpg" },
-  { id: "i-patat-7", categoria: "i-patat", nome: "I patat 7",
+    prezzo: 9.50, foto: "menu/patat-o-forn-3.jpg" },
+  { id: "patat-bugghiut-1", categoria: "i-patat", nome: "Patat Bugghiut 1",
     descrizione: "Mozzarella, peperoni, philadelphia, patate lesse e mortadella",
-    prezzo: 9.00, foto: "menu/i-patat-7.jpg" },
-  { id: "i-patat-8", categoria: "i-patat", nome: "I patat 8",
+    prezzo: 9.00, foto: "menu/patat-bugghiut-1.jpg" },
+  { id: "patat-bugghiut-2", categoria: "i-patat", nome: "Patat Bugghiut 2",
     descrizione: "Mozzarella, patate lesse, salmone, burrata e asparagi",
-    prezzo: 10.00, foto: "menu/i-patat-8.jpg" },
-  { id: "i-patat-9", categoria: "i-patat", nome: "I patat 9",
+    prezzo: 10.00, foto: "menu/patat-bugghiut-2.jpg" },
+  { id: "patat-bugghiut-3", categoria: "i-patat", nome: "Patat Bugghiut 3",
     descrizione: "Pomodoro, mozzarella, patate lesse, 'nduja, carciofi e brie",
-    prezzo: 9.50, foto: "menu/i-patat-9.jpg", tag: ["piccante"] },
+    prezzo: 9.50, foto: "menu/patat-bugghiut-3.jpg", tag: ["piccante"] },
 
   /* ---------------- CALZONE ---------------- */
   { id: "calzone-farcito", categoria: "calzone", nome: "Calzone farcito",
@@ -619,9 +618,6 @@ const PRODOTTI = [
     descrizione: "T-shirt manica corta nera personalizzata. Uomo/donna, taglie S, M, L, XL.",
     prezzo: 20.00, foto: "menu/menza-parola.jpg" },
 
-  /* ---------------- MEAL DEALS ---------------- */
-  { id: "scegli-il-menu", categoria: "meal-deals", nome: "Scegli il Menù",
-    prezzo: 19.50, foto: "menu/scegli-il-menu.jpg" },
 ];
 
 /* Etichette dei tag mostrate sulle card — modifica qui i testi */

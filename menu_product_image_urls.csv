@@ -76,21 +76,21 @@ u-tumazzu,pizze-novita,U'tumazzu,
 a-prescia,pizze-novita,A'prescia,
 a-puveredda,pizze-novita,A' Puveredda,https://rs-menus-api.roocdn.com/images/30114d83-5bb3-43c9-b918-8a40ff5d39a0/image.jpeg?width={w}&height={h}&auto=webp&format=jpg&fit=crop
 milingiana-1,milingiana-friuta,Milingiana 1,https://rs-menus-api.roocdn.com/images/72f54577-684a-43fa-9701-be292131fc15/image.jpeg?width={w}&height={h}&auto=webp&format=jpg&fit=crop
-milingiana-2,milingiana-friuta,Milingiana 2,https://rs-menus-api.roocdn.com/images/957c89a3-4db4-4168-8195-12dab4639c16/image.jpeg?width={w}&height={h}&auto=webp&format=jpg&fit=crop
-milingiana-3,milingiana-friuta,Milingiana 3,https://rs-menus-api.roocdn.com/images/70909000-8fc0-4b6e-8e8d-789643853509/image.jpeg?width={w}&height={h}&auto=webp&format=jpg&fit=crop
-milingiana-4,milingiana-friuta,Milingiana 4,https://rs-menus-api.roocdn.com/images/b11fee0e-0659-4a92-8c57-63b05ad49adc/image.jpeg?width={w}&height={h}&auto=webp&format=jpg&fit=crop
+milingiana-4,milingiana-friuta,Milingiana 4,https://rs-menus-api.roocdn.com/images/957c89a3-4db4-4168-8195-12dab4639c16/image.jpeg?width={w}&height={h}&auto=webp&format=jpg&fit=crop
+milingiana-2,milingiana-friuta,Milingiana 2,https://rs-menus-api.roocdn.com/images/70909000-8fc0-4b6e-8e8d-789643853509/image.jpeg?width={w}&height={h}&auto=webp&format=jpg&fit=crop
+milingiana-8,milingiana-friuta,Milingiana 8,https://rs-menus-api.roocdn.com/images/b11fee0e-0659-4a92-8c57-63b05ad49adc/image.jpeg?width={w}&height={h}&auto=webp&format=jpg&fit=crop
 milingiana-5,milingiana-friuta,Milingiana 5,https://rs-menus-api.roocdn.com/images/a1f01aa3-0496-4f22-9898-c660e8826023/image.jpeg?width={w}&height={h}&auto=webp&format=jpg&fit=crop
-milingiana-6,milingiana-friuta,Milingiana 6,https://rs-menus-api.roocdn.com/images/957c89a3-4db4-4168-8195-12dab4639c16/image.jpeg?width={w}&height={h}&auto=webp&format=jpg&fit=crop
-milingiana-7,milingiana-friuta,Milingiana 7,https://rs-menus-api.roocdn.com/images/fd3285fb-b5b2-4952-a081-b20ddbafcc2c/image.jpeg?width={w}&height={h}&auto=webp&format=jpg&fit=crop
-i-patat-1,i-patat,I patat 1,https://rs-menus-api.roocdn.com/images/f6f11b80-9855-4ff1-9ee6-738658597d30/image.jpeg?width={w}&height={h}&auto=webp&format=jpg&fit=crop
-i-patat-2,i-patat,I patat 2,https://rs-menus-api.roocdn.com/images/19261feb-5494-487a-8ae1-c0e5384d2b87/image.jpeg?width={w}&height={h}&auto=webp&format=jpg&fit=crop
-i-patat-3,i-patat,I patat 3,https://rs-menus-api.roocdn.com/images/512bc301-c466-4933-b9c8-96066f1499c4/image.jpeg?width={w}&height={h}&auto=webp&format=jpg&fit=crop
-i-patat-4,i-patat,I patat 4,https://rs-menus-api.roocdn.com/images/ace720b9-dfd7-4ccd-ad58-0880f82e947a/image.jpeg?width={w}&height={h}&auto=webp&format=jpg&fit=crop
-i-patat-5,i-patat,I patat 5,https://rs-menus-api.roocdn.com/images/056287d3-8d92-4eef-a833-89e825f4b5f7/image.jpeg?width={w}&height={h}&auto=webp&format=jpg&fit=crop
-i-patat-6,i-patat,I patat 6,https://rs-menus-api.roocdn.com/images/6fd39527-f6a7-43ff-81dd-5fc9160cad3d/image.jpeg?width={w}&height={h}&auto=webp&format=jpg&fit=crop
-i-patat-7,i-patat,I patat 7,https://rs-menus-api.roocdn.com/images/3d1bb4d7-aa00-4705-b6fa-c962335004b9/image.jpeg?width={w}&height={h}&auto=webp&format=jpg&fit=crop
-i-patat-8,i-patat,I patat 8,https://rs-menus-api.roocdn.com/images/9b9ae115-226e-483f-a6e5-03ab8747a707/image.jpeg?width={w}&height={h}&auto=webp&format=jpg&fit=crop
-i-patat-9,i-patat,I patat 9,
+milingiana-3,milingiana-friuta,Milingiana 3,https://rs-menus-api.roocdn.com/images/957c89a3-4db4-4168-8195-12dab4639c16/image.jpeg?width={w}&height={h}&auto=webp&format=jpg&fit=crop
+milingiana-6,milingiana-friuta,Milingiana 6,https://rs-menus-api.roocdn.com/images/fd3285fb-b5b2-4952-a081-b20ddbafcc2c/image.jpeg?width={w}&height={h}&auto=webp&format=jpg&fit=crop
+patat-friut-1,i-patat,Patat Friut 1,https://rs-menus-api.roocdn.com/images/f6f11b80-9855-4ff1-9ee6-738658597d30/image.jpeg?width={w}&height={h}&auto=webp&format=jpg&fit=crop
+patat-friut-2,i-patat,Patat Friut 2,https://rs-menus-api.roocdn.com/images/19261feb-5494-487a-8ae1-c0e5384d2b87/image.jpeg?width={w}&height={h}&auto=webp&format=jpg&fit=crop
+patat-friut-3,i-patat,Patat Friut 3,https://rs-menus-api.roocdn.com/images/512bc301-c466-4933-b9c8-96066f1499c4/image.jpeg?width={w}&height={h}&auto=webp&format=jpg&fit=crop
+patat-o-forn-1,i-patat,Patat o' forn 1,https://rs-menus-api.roocdn.com/images/ace720b9-dfd7-4ccd-ad58-0880f82e947a/image.jpeg?width={w}&height={h}&auto=webp&format=jpg&fit=crop
+patat-o-forn-2,i-patat,Patat o' forn 2,https://rs-menus-api.roocdn.com/images/056287d3-8d92-4eef-a833-89e825f4b5f7/image.jpeg?width={w}&height={h}&auto=webp&format=jpg&fit=crop
+patat-o-forn-3,i-patat,Patat o' forn 3,https://rs-menus-api.roocdn.com/images/6fd39527-f6a7-43ff-81dd-5fc9160cad3d/image.jpeg?width={w}&height={h}&auto=webp&format=jpg&fit=crop
+patat-bugghiut-1,i-patat,Patat Bugghiut 1,https://rs-menus-api.roocdn.com/images/3d1bb4d7-aa00-4705-b6fa-c962335004b9/image.jpeg?width={w}&height={h}&auto=webp&format=jpg&fit=crop
+patat-bugghiut-2,i-patat,Patat Bugghiut 2,https://rs-menus-api.roocdn.com/images/9b9ae115-226e-483f-a6e5-03ab8747a707/image.jpeg?width={w}&height={h}&auto=webp&format=jpg&fit=crop
+patat-bugghiut-3,i-patat,Patat Bugghiut 3,
 calzone-farcito,calzone,Calzone farcito,
 l-hamburgherino,calzoncini,L'hamburgherino,https://rs-menus-api.roocdn.com/images/e2be2183-2bef-442e-a583-8650a251beeb/image.jpeg?width={w}&height={h}&auto=webp&format=jpg&fit=crop
 calzoncino-10,calzoncini,Calzoncino 10,https://rs-menus-api.roocdn.com/images/2e746c66-d46d-471c-8820-5b7a68d2d930/image.jpeg?width={w}&height={h}&auto=webp&format=jpg&fit=crop
@@ -164,4 +164,3 @@ ceres-33cl,birre,Ceres 33cl,https://rs-menus-api.roocdn.com/images/74ebfa54-da02
 a-raggiata,birre,A' Raggiata,https://rs-menus-api.roocdn.com/images/7fdbd6cd-f4c0-4cdc-8fce-fa2200baf494/image.jpeg?width={w}&height={h}&auto=webp&format=jpg&fit=crop
 messina-cristalli-di-sale-50cl,birre,Messina Cristalli di Sale 50cl,
 menza-parola,t-shirt,Menza parola,https://rs-menus-api.roocdn.com/images/917ec924-c309-4706-90a3-b4842a6fd252/image.jpeg?width={w}&height={h}&auto=webp&format=jpg&fit=crop
-scegli-il-menu,meal-deals,Scegli il Menù,https://rs-menus-api.roocdn.com/images/96f58f64-7e9e-4e6d-a79d-0aff236f482e/image.jpeg?width={w}&height={h}&auto=webp&format=jpg&fit=crop
