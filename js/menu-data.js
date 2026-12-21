@@ -178,7 +178,7 @@ const PRODOTTI = [
     descrizione: "Pomodoro, mozzarella, tonno, olive taggiasche e dopo cottura mozzarella di bufala",
     prezzo: 9.00, foto: "menu/a-minchiata.jpg" },
   { id: "u-beddu", categoria: "pizze-storiche", nome: "U'beddu",
-    descrizione: "Pomodoro, mozzarella dopo cottura, funghi, rucola, prosciutto crudo e olio di tartufo",
+    descrizione: "Pomodoro, mozzarella, funghi, rucola, prosciutto crudo e olio di tartufo",
     prezzo: 9.50, foto: "menu/u-beddu.jpg" },
   { id: "a-zzita", categoria: "pizze-storiche", nome: "A'zzita",
     descrizione: "Pomodoro, mozzarella, brie, carciofi e dopo cottura bresaola",
